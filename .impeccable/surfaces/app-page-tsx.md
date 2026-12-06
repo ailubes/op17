@@ -20,4 +20,5 @@ FIRST VIEWPORT: left, "Oleh Plotnytskyi / Calibre 17" headline, one-line bio, th
 FORM: candidate 6 of 7 (haute-horlogerie catalogue), seed:460621b37e114525. Signature interaction: scroll turns the bezel through seasons 2015→2028, each season clicking into place with its trophy. Below: "Movement" spec sheet; "Two homes" dual-time (Vinnytsia / Perugia). Motion grammar: mechanical, stepped, eased like a watch hand.
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
 
-Unresolved: final honours counts per competition to verify before build.
+Resolved: honours counts verified Dec 2026 (CEV, LegaVolley, Volleyball World, Wikipedia, glavcom.ua, suspilne.media); see lib/calibre-copy.ts.
+Build note: on the seasons dial the hour hand turns, not the bezel, so the season numerals stay upright and readable; each season's trophy shows under the dial with the year in the date window.

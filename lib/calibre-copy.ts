@@ -7,7 +7,7 @@ import type { AppLocale } from "@/lib/locale";
  */
 
 export type Honour = { count: string; name: string; years: string };
-export type Season = { year: string; title: string; text: string };
+export type Season = { year: string; title: string; text: string; trophy: string };
 
 export type CalibreCopy = {
   nav: { story: string; honours: string; seasons: string; homes: string; gallery: string; shop: string; partners: string; menu: string; close: string };
@@ -20,7 +20,8 @@ export type CalibreCopy = {
   homes: { title: string; intro: string; a: { city: string; region: string; text: string }; b: { city: string; region: string; text: string }; family: string; familyAlt: string; fishingAlt: string };
   gallery: { title: string; items: { src: string; alt: string }[] };
   shop: { title: string; text: string; cta: string };
-  partners: { title: string; text: string };
+  partners: { title: string; text: string; submit: string; sending: string };
+  credit: string;
   footer: { rights: string; privacy: string };
 };
 
@@ -88,18 +89,18 @@ export const calibreCopy: Record<AppLocale, CalibreCopy> = {
       title: "Season by season",
       intro: "Scroll and the dial turns with him.",
       items: [
-        { year: "2015", title: "Lokomotyv Kharkiv", text: "Turns professional at 18 and wins the Ukrainian Cup and Championship in his first season." },
-        { year: "2016", title: "U20 European MVP", text: "MVP and best outside spiker at the U20 European Championship, with silver for Ukraine." },
-        { year: "2017", title: "Italy and Ukraine", text: "Debuts for the national team and joins Vero Volley Monza in the SuperLega." },
-        { year: "2018", title: "Captain at 21", text: "Takes the armband for Ukraine and keeps it for seven seasons." },
-        { year: "2019", title: "Perugia, number 17", text: "Signs for Sir Safety Perugia and wins the Supercoppa in his first months." },
-        { year: "2020", title: "Supercoppa again", text: "A second Supercoppa as Perugia settle among Italy's elite." },
-        { year: "2021", title: "European League silver", text: "Leads Ukraine to the final of the European League." },
-        { year: "2022", title: "World champions", text: "Coppa Italia, Supercoppa MVP, then Perugia's first Club World Championship in December." },
-        { year: "2023", title: "MVP of the world", text: "Club World champion again and MVP of the tournament. Best receiver in the SuperLega." },
-        { year: "2024", title: "The Italian treble", text: "Scudetto, Coppa Italia and Supercoppa in a single season." },
-        { year: "2025", title: "Champions of Europe", text: "Perugia's first Champions League, in Łódź, with Oleh named best outside hitter. Club World champion a third time in Belém." },
-        { year: "2026", title: "The quadruple", text: "Champions League again in Turin and the Scudetto complete a four-trophy season. Back with Ukraine, signed in Perugia to 2028." },
+        { year: "2015", title: "Lokomotyv Kharkiv", text: "Turns professional at 18 and wins the Ukrainian Cup and Championship in his first season." , trophy: "Ukrainian Cup and Championship" },
+        { year: "2016", title: "U20 European MVP", text: "MVP and best outside spiker at the U20 European Championship, with silver for Ukraine." , trophy: "U20 European MVP" },
+        { year: "2017", title: "Italy and Ukraine", text: "Debuts for the national team and joins Vero Volley Monza in the SuperLega." , trophy: "National team debut" },
+        { year: "2018", title: "Captain at 21", text: "Takes the armband for Ukraine and keeps it for seven seasons." , trophy: "Captain's armband" },
+        { year: "2019", title: "Perugia, number 17", text: "Signs for Sir Safety Perugia and wins the Supercoppa in his first months." , trophy: "Supercoppa Italiana" },
+        { year: "2020", title: "Supercoppa again", text: "A second Supercoppa as Perugia settle among Italy's elite." , trophy: "Supercoppa Italiana" },
+        { year: "2021", title: "European League silver", text: "Leads Ukraine to the final of the European League." , trophy: "European League silver" },
+        { year: "2022", title: "World champions", text: "Coppa Italia, Supercoppa MVP, then Perugia's first Club World Championship in December." , trophy: "Club World Championship" },
+        { year: "2023", title: "MVP of the world", text: "Club World champion again and MVP of the tournament. Best receiver in the SuperLega." , trophy: "Club World Championship, MVP" },
+        { year: "2024", title: "The Italian treble", text: "Scudetto, Coppa Italia and Supercoppa in a single season." , trophy: "Scudetto, Coppa, Supercoppa" },
+        { year: "2025", title: "Champions of Europe", text: "Perugia's first Champions League, in Łódź, with Oleh named best outside hitter. Club World champion a third time in Belém." , trophy: "Champions League" },
+        { year: "2026", title: "The quadruple", text: "Champions League again in Turin and the Scudetto complete a four-trophy season. Back with Ukraine, signed in Perugia to 2028." , trophy: "Champions League, Scudetto" },
       ],
     },
     perugia: {
@@ -132,7 +133,8 @@ export const calibreCopy: Record<AppLocale, CalibreCopy> = {
       ],
     },
     shop: { title: "The #17 collection", text: "Official merchandise from Oleh's own store.", cta: "Visit the shop" },
-    partners: { title: "Partnerships and press", text: "Brands, clubs, media and event organisers can reach Oleh's team here." },
+    partners: { title: "Partnerships and press", text: "Brands, clubs, media and event organisers can reach Oleh's team here.", submit: "Send message", sending: "Sending…" },
+    credit: "Photo: @JustSirPics",
     footer: { rights: "Official website of Oleh Plotnytskyi", privacy: "Privacy" },
   },
 
@@ -192,18 +194,18 @@ export const calibreCopy: Record<AppLocale, CalibreCopy> = {
       title: "Сезон за сезоном",
       intro: "Гортайте, і циферблат обертається разом із ним.",
       items: [
-        { year: "2015", title: "«Локомотив» Харків", text: "Стає професіоналом у 18 і в першому ж сезоні виграє Кубок і чемпіонат України." },
-        { year: "2016", title: "MVP Європи U20", text: "MVP і найкращий догравальник юніорського Євро, срібло для України." },
-        { year: "2017", title: "Італія та збірна", text: "Дебютує за збірну і переходить до «Монци» в італійську Суперлігу." },
-        { year: "2018", title: "Капітан у 21", text: "Отримує капітанську пов'язку збірної та носить її сім сезонів." },
-        { year: "2019", title: "«Перуджа», номер 17", text: "Підписує контракт із «Перуджею» і одразу виграє Суперкубок." },
-        { year: "2020", title: "Знову Суперкубок", text: "Другий Суперкубок, «Перуджа» серед еліти Італії." },
-        { year: "2021", title: "Срібло Євроліги", text: "Виводить Україну до фіналу Золотої Євроліги." },
-        { year: "2022", title: "Чемпіони світу", text: "Кубок Італії, MVP Суперкубка, а в грудні перший для «Перуджі» клубний чемпіонат світу." },
-        { year: "2023", title: "MVP світу", text: "Знову клубний чемпіон світу і MVP турніру. Найкращий приймальний Суперліги." },
-        { year: "2024", title: "Італійський требл", text: "Скудетто, Кубок і Суперкубок Італії за один сезон." },
-        { year: "2025", title: "Чемпіони Європи", text: "Перша Ліга чемпіонів «Перуджі» в Лодзі, Олег найкращий догравальник. Утретє клубний чемпіон світу в Белені." },
-        { year: "2026", title: "Квадрупл", text: "Ще одна Ліга чемпіонів у Турині та скудетто завершують сезон із чотирма трофеями. Повернення до збірної, контракт до 2028." },
+        { year: "2015", title: "«Локомотив» Харків", text: "Стає професіоналом у 18 і в першому ж сезоні виграє Кубок і чемпіонат України." , trophy: "Кубок і чемпіонат України" },
+        { year: "2016", title: "MVP Європи U20", text: "MVP і найкращий догравальник юніорського Євро, срібло для України." , trophy: "MVP Євро U20" },
+        { year: "2017", title: "Італія та збірна", text: "Дебютує за збірну і переходить до «Монци» в італійську Суперлігу." , trophy: "Дебют у збірній" },
+        { year: "2018", title: "Капітан у 21", text: "Отримує капітанську пов'язку збірної та носить її сім сезонів." , trophy: "Капітанська пов'язка" },
+        { year: "2019", title: "«Перуджа», номер 17", text: "Підписує контракт із «Перуджею» і одразу виграє Суперкубок." , trophy: "Суперкубок Італії" },
+        { year: "2020", title: "Знову Суперкубок", text: "Другий Суперкубок, «Перуджа» серед еліти Італії." , trophy: "Суперкубок Італії" },
+        { year: "2021", title: "Срібло Євроліги", text: "Виводить Україну до фіналу Євроліги." , trophy: "Срібло Євроліги" },
+        { year: "2022", title: "Чемпіони світу", text: "Кубок Італії, MVP Суперкубка, а в грудні перший для «Перуджі» клубний чемпіонат світу." , trophy: "Клубний чемпіонат світу" },
+        { year: "2023", title: "MVP світу", text: "Знову клубний чемпіон світу і MVP турніру. Найкращий приймальний Суперліги." , trophy: "Клубний чемпіонат світу, MVP" },
+        { year: "2024", title: "Італійський требл", text: "Скудетто, Кубок і Суперкубок Італії за один сезон." , trophy: "Скудетто, Кубок, Суперкубок" },
+        { year: "2025", title: "Чемпіони Європи", text: "Перша Ліга чемпіонів «Перуджі» в Лодзі, Олег найкращий догравальник. Утретє клубний чемпіон світу в Белені." , trophy: "Ліга чемпіонів" },
+        { year: "2026", title: "Квадрупл", text: "Ще одна Ліга чемпіонів у Турині та скудетто завершують сезон із чотирма трофеями. Повернення до збірної, контракт до 2028." , trophy: "Ліга чемпіонів, скудетто" },
       ],
     },
     perugia: {
@@ -236,7 +238,8 @@ export const calibreCopy: Record<AppLocale, CalibreCopy> = {
       ],
     },
     shop: { title: "Колекція #17", text: "Офіційний мерч із власного магазину Олега.", cta: "До магазину" },
-    partners: { title: "Партнерство та преса", text: "Бренди, клуби, медіа та організатори подій можуть звернутися до команди Олега тут." },
+    partners: { title: "Партнерство та преса", text: "Бренди, клуби, медіа та організатори подій можуть звернутися до команди Олега тут.", submit: "Надіслати повідомлення", sending: "Надсилаємо…" },
+    credit: "Фото: @JustSirPics",
     footer: { rights: "Офіційний сайт Олега Плотницького", privacy: "Конфіденційність" },
   },
 
@@ -296,18 +299,18 @@ export const calibreCopy: Record<AppLocale, CalibreCopy> = {
       title: "Stagione per stagione",
       intro: "Scorri e il quadrante gira con lui.",
       items: [
-        { year: "2015", title: "Lokomotyv Kharkiv", text: "Professionista a 18 anni, vince Coppa e campionato ucraino alla prima stagione." },
-        { year: "2016", title: "MVP europeo Under 20", text: "MVP e miglior schiacciatore all'Europeo Under 20, argento per l'Ucraina." },
-        { year: "2017", title: "Italia e nazionale", text: "Esordisce in nazionale e passa alla Vero Volley Monza in SuperLega." },
-        { year: "2018", title: "Capitano a 21 anni", text: "Prende la fascia dell'Ucraina e la tiene per sette stagioni." },
-        { year: "2019", title: "Perugia, numero 17", text: "Firma con la Sir Safety Perugia e vince subito la Supercoppa." },
-        { year: "2020", title: "Ancora Supercoppa", text: "Seconda Supercoppa, Perugia tra le grandi d'Italia." },
-        { year: "2021", title: "Argento in European League", text: "Porta l'Ucraina in finale di European League." },
-        { year: "2022", title: "Campioni del mondo", text: "Coppa Italia, MVP di Supercoppa e a dicembre il primo Mondiale per club di Perugia." },
-        { year: "2023", title: "MVP del mondo", text: "Di nuovo campione del mondo per club e MVP del torneo. Miglior ricevitore della SuperLega." },
-        { year: "2024", title: "Il triplete", text: "Scudetto, Coppa Italia e Supercoppa nella stessa stagione." },
-        { year: "2025", title: "Campioni d'Europa", text: "La prima Champions League di Perugia a Łódź, Oleh miglior schiacciatore. Terzo Mondiale per club a Belém." },
-        { year: "2026", title: "Il poker", text: "La seconda Champions a Torino e lo scudetto chiudono una stagione da quattro trofei. Di nuovo in nazionale, a Perugia fino al 2028." },
+        { year: "2015", title: "Lokomotyv Kharkiv", text: "Professionista a 18 anni, vince Coppa e campionato ucraino alla prima stagione." , trophy: "Coppa e campionato ucraino" },
+        { year: "2016", title: "MVP europeo Under 20", text: "MVP e miglior schiacciatore all'Europeo Under 20, argento per l'Ucraina." , trophy: "MVP Europeo Under 20" },
+        { year: "2017", title: "Italia e nazionale", text: "Esordisce in nazionale e passa alla Vero Volley Monza in SuperLega." , trophy: "Esordio in nazionale" },
+        { year: "2018", title: "Capitano a 21 anni", text: "Prende la fascia dell'Ucraina e la tiene per sette stagioni." , trophy: "Fascia da capitano" },
+        { year: "2019", title: "Perugia, numero 17", text: "Firma con la Sir Safety Perugia e vince subito la Supercoppa." , trophy: "Supercoppa Italiana" },
+        { year: "2020", title: "Ancora Supercoppa", text: "Seconda Supercoppa, Perugia tra le grandi d'Italia." , trophy: "Supercoppa Italiana" },
+        { year: "2021", title: "Argento in European League", text: "Porta l'Ucraina in finale di European League." , trophy: "Argento European League" },
+        { year: "2022", title: "Campioni del mondo", text: "Coppa Italia, MVP di Supercoppa e a dicembre il primo Mondiale per club di Perugia." , trophy: "Mondiale per club" },
+        { year: "2023", title: "MVP del mondo", text: "Di nuovo campione del mondo per club e MVP del torneo. Miglior ricevitore della SuperLega." , trophy: "Mondiale per club, MVP" },
+        { year: "2024", title: "Il triplete", text: "Scudetto, Coppa Italia e Supercoppa nella stessa stagione." , trophy: "Scudetto, Coppa, Supercoppa" },
+        { year: "2025", title: "Campioni d'Europa", text: "La prima Champions League di Perugia a Łódź, Oleh miglior schiacciatore. Terzo Mondiale per club a Belém." , trophy: "Champions League" },
+        { year: "2026", title: "Il poker", text: "La seconda Champions a Torino e lo scudetto chiudono una stagione da quattro trofei. Di nuovo in nazionale, a Perugia fino al 2028." , trophy: "Champions League, Scudetto" },
       ],
     },
     perugia: {
@@ -340,7 +343,8 @@ export const calibreCopy: Record<AppLocale, CalibreCopy> = {
       ],
     },
     shop: { title: "La collezione #17", text: "Merchandising ufficiale dallo store di Oleh.", cta: "Vai allo shop" },
-    partners: { title: "Partnership e stampa", text: "Brand, club, media e organizzatori di eventi possono contattare qui il team di Oleh." },
+    partners: { title: "Partnership e stampa", text: "Brand, club, media e organizzatori di eventi possono contattare qui il team di Oleh.", submit: "Invia messaggio", sending: "Invio in corso…" },
+    credit: "Foto: @JustSirPics",
     footer: { rights: "Sito ufficiale di Oleh Plotnytskyi", privacy: "Privacy" },
   },
 };

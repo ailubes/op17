@@ -52,7 +52,6 @@ export const Dial: React.FC<DialProps> = ({
   const mDeg = minuteDeg ?? active * 30 + 96;
   const apR = 150;
   const s = photo?.scale ?? 1;
-  const inner = apR + 14;
 
   return (
     <svg viewBox="0 0 620 620" className={`c17-dial ${className ?? ""}`} role="img" aria-label={label}>
@@ -130,22 +129,15 @@ export const Dial: React.FC<DialProps> = ({
         </>
       )}
 
-      {/* hands */}
-      {photo ? (
-        // Date-style pointer outside the aperture: points at the current season without covering it.
-        <g style={{ transform: `rotate(${hDeg}deg)`, transformOrigin: "310px 310px" }} className="hour">
-          <path d={`M${C},${C - 166} L${C - 9},${C - 182} L${C + 9},${C - 182} Z`} fill="#c39a45" />
-        </g>
-      ) : (
-        <g strokeLinecap="round">
-          <line className="hour" x1={C} y1={C + 18} x2={C} y2={C - (minuteDeg === undefined ? 172 : 150)} stroke="#24272a" strokeWidth={11} style={{ transform: `rotate(${hDeg}deg)` }} />
-          {minuteDeg !== undefined && (
-            <line className="min" x1={C} y1={C + 24} x2={C} y2={C - 222} stroke="#656c72" strokeWidth={6} style={{ transform: `rotate(${mDeg}deg)` }} />
-          )}
-        </g>
-      )}
+      {/* hands: drawn over the aperture, like a real dial over its window */}
+      <g strokeLinecap="round">
+        <line className="hour" x1={C} y1={C + 18} x2={C} y2={C - (photo ? 176 : minuteDeg === undefined ? 172 : 150)} stroke="#24272a" strokeWidth={photo ? 9 : 11} style={{ transform: `rotate(${hDeg}deg)` }} />
+        {(photo || minuteDeg !== undefined) && (
+          <line className="min" x1={C} y1={C + 24} x2={C} y2={C - (photo ? 240 : 222)} stroke={photo ? "#3b4045" : "#656c72"} strokeWidth={photo ? 5 : 6} style={{ transform: `rotate(${mDeg}deg)` }} />
+        )}
+      </g>
       <g className={sweep ? "sec" : undefined} style={secondDeg !== undefined ? { transform: `rotate(${secondDeg}deg)`, transformOrigin: "310px 310px" } : undefined}>
-        <path d={`M${C - 3},${photo ? C - inner : C + 34} L${C},${C - 250} L${C + 3},${photo ? C - inner : C + 34} Z`} fill={`url(#fl${uid})`} />
+        <path d={`M${C - 3},${C + 34} L${C},${C - 250} L${C + 3},${C + 34} Z`} fill={`url(#fl${uid})`} />
         <path d={`M${C},${C - 262} C${C - 13},${C - 232} ${C - 15},${C - 212} ${C},${C - 192} C${C + 15},${C - 212} ${C + 12},${C - 236} ${C},${C - 262} Z`} fill="#ff3b1f" />
         <path d={`M${C},${C - 238} C${C - 6},${C - 222} ${C - 6},${C - 210} ${C},${C - 200} C${C + 6},${C - 210} ${C + 5},${C - 224} ${C},${C - 238} Z`} fill="#ffb000" />
       </g>
@@ -158,7 +150,7 @@ export const Dial: React.FC<DialProps> = ({
           </text>
         </g>
       )}
-      {!photo && <circle cx={C} cy={C} r={12} fill="#c39a45" stroke="#ffffff" strokeWidth={3} />}
+      {<circle cx={C} cy={C} r={12} fill="#c39a45" stroke="#ffffff" strokeWidth={3} />}
     </svg>
   );
 };

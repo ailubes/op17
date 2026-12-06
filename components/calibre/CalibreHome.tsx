@@ -8,7 +8,8 @@ import { getCalibreCopy, type CalibreCopy } from "@/lib/calibre-copy";
 import { getMessages, type HomeMessages } from "@/lib/i18n";
 import { getClientLocale, setClientLocale, type AppLocale } from "@/lib/locale";
 
-const HERO_PHOTO = { src: "/images/oleh-attack.jpg", x: 560, y: 205, w: 800, h: 533, scale: 1.12 };
+// Framed so his face sits in the lower half of the aperture, clear of the hands at 10:10.
+const HERO_PHOTO = { src: "/images/oleh-attack.jpg", x: 545, y: 110, w: 800, h: 533, scale: 1.12 };
 const LOCALES: { id: AppLocale; label: string }[] = [
   { id: "en", label: "EN" },
   { id: "uk", label: "UA" },
@@ -92,7 +93,7 @@ const Hero: React.FC<{ c: CalibreCopy }> = ({ c }) => {
             </div>
           </div>
           <div className="dialbox">
-            <Dial active={SEASON_YEARS.length - 1} ring={ring} label={c.hero.dialLabel} photo={{ ...HERO_PHOTO, alt: c.hero.photoAlt }} />
+            <Dial active={SEASON_YEARS.length - 1} minuteDeg={60} ring={ring} label={c.hero.dialLabel} photo={{ ...HERO_PHOTO, alt: c.hero.photoAlt }} />
           </div>
         </div>
         <div className="c17-caseback" aria-label={c.caseback.label}>
@@ -161,8 +162,7 @@ const Honours: React.FC<{ c: CalibreCopy }> = ({ c }) => (
         <ul>
           {c.honours.awards.map((a) => (
             <li key={a.name + a.years}>
-              <span className="k">{a.count}</span>
-              <span className="t">{a.name}</span>
+              <span className="t">{a.count}, {a.name}</span>
               <span className="y num">{a.years}</span>
             </li>
           ))}
@@ -202,15 +202,17 @@ const Seasons: React.FC<{ c: CalibreCopy }> = ({ c }) => {
             </div>
             <div className="now" aria-live="polite">
               <b className="num">{item.year}</b>
-              <span>{item.title}</span>
+              <span>{item.trophy}</span>
             </div>
           </div>
           <ol ref={listRef}>
             {c.seasons.items.map((s, i) => (
               <li key={s.year} data-i={i} data-active={i === active}>
                 <span className="y num">{s.year}</span>
-                <h3>{s.title}</h3>
-                <p>{s.text}</p>
+                <div>
+                  <h3>{s.title}</h3>
+                  <p>{s.text}</p>
+                </div>
               </li>
             ))}
           </ol>
@@ -263,6 +265,7 @@ const Perugia: React.FC<{ c: CalibreCopy }> = ({ c }) => {
         </div>
         <div className="photo">
           <img src="/images/oleh-perugia.jpg" alt={c.perugia.photoAlt} loading="lazy" />
+          <small className="credit">{c.credit}</small>
         </div>
       </div>
     </section>
@@ -382,7 +385,7 @@ const Partners: React.FC<{ c: CalibreCopy; f: HomeMessages["contact"] }> = ({ c,
         <div>
           <h2 className="sec-title" id="c17-pt">{c.partners.title}</h2>
           <p className="sec-intro">{c.partners.text}</p>
-          <ul>
+          <ul className="for">
             {f.availableFor.map((a) => (
               <li key={a}>{a}</li>
             ))}
@@ -426,7 +429,7 @@ const Partners: React.FC<{ c: CalibreCopy; f: HomeMessages["contact"] }> = ({ c,
               </label>
               <div className="full">
                 <button className="btn btn-ink" type="submit" disabled={state.submitting}>
-                  {state.submitting ? f.sendingButton : f.submitButton}
+                  {state.submitting ? c.partners.sending : c.partners.submit}
                 </button>
                 {state.errors && Object.keys(state.errors).length > 0 && <p className="err" role="alert">{f.errorMessage}</p>}
               </div>
