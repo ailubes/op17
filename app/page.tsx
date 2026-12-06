@@ -1,5 +1,6 @@
 import { cookies } from "next/headers";
-import App from "../App";
+import "./calibre.css";
+import { CalibreHome } from "@/components/calibre/CalibreHome";
 import { DEFAULT_LOCALE, LOCALE_COOKIE, normalizeLocale } from "@/lib/locale";
 
 export default async function HomePage() {
@@ -7,5 +8,5 @@ export default async function HomePage() {
   const cookieValue = cookieStore.get(LOCALE_COOKIE)?.value;
   const locale = normalizeLocale(cookieValue) || DEFAULT_LOCALE;
 
-  return <App initialLocale={locale} />;
+  return <CalibreHome initialLocale={locale} />;
 }
