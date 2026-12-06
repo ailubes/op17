@@ -105,7 +105,7 @@ export const Dial: React.FC<DialProps> = ({
               textAnchor="middle"
               fontFamily="Forum, serif"
               fontSize={20}
-              fill={i === active ? "#9c7a2e" : "#8a9095"}
+              fill={i === active ? "#7f611f" : "#6f767c"}
             >
               {y}
             </text>
@@ -145,7 +145,7 @@ export const Dial: React.FC<DialProps> = ({
         // Date window: sits over the hands like a watch's aperture plate.
         <g>
           <rect x={C - 66} y={C + 58} width={132} height={52} rx={26} fill="#ffffff" stroke="#d5d8da" />
-          <text className="num" x={C} y={C + 97} textAnchor="middle" fontFamily="Forum, serif" fontSize={38} fill="#8a6a22">
+          <text className="num" x={C} y={C + 97} textAnchor="middle" fontFamily="Forum, serif" fontSize={38} fill="#7f611f">
             {center}
           </text>
         </g>

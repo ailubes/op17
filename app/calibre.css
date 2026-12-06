@@ -16,6 +16,7 @@
   --gold: #c39a45;
   --gold-hi: #e3c27a;
   --gold-ink: #7f611f;
+  --gold-large: #9a7629; /* gold for display-size text: 3.6:1 on paper */
   --flame-1: #ff3b1f;
   --flame-2: #ffb000;
   --display: "Forum", "Times New Roman", serif;
@@ -57,7 +58,7 @@
 .c17-head { position: sticky; top: 0; z-index: 40; background: rgba(251, 251, 249, .94); backdrop-filter: saturate(1.2) blur(10px); border-bottom: 1px solid var(--ti-100); }
 .c17-head .bar { display: flex; align-items: center; justify-content: space-between; height: 68px; gap: 24px; }
 .c17-mark { font: 400 26px/1 var(--display); text-decoration: none; color: var(--ti-950); }
-.c17-mark b { font-weight: 400; color: var(--gold); }
+.c17-mark b { font-weight: 400; color: var(--gold-large); }
 .c17-nav { display: flex; gap: clamp(14px, 2vw, 28px); font-size: 15px; }
 .c17-nav a { text-decoration: none; color: var(--ti-700); padding: 8px 0; background: linear-gradient(var(--gold), var(--gold)) no-repeat 0 100% / 0 1px; transition: background-size .3s var(--ease), color .2s; }
 .c17-nav a:hover { color: var(--ti-950); background-size: 100% 1px; }
@@ -79,7 +80,7 @@
 .c17-hero .stage { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(24px, 4vw, 64px); align-items: center; }
 .c17-hero h1 { font-size: clamp(48px, 6.4vw, 96px); line-height: .98; margin: 0 0 22px; color: var(--ti-950); }
 .c17-hero h1 span { display: block; color: var(--ti-500); }
-.c17-hero h1 span em { font-style: normal; color: var(--gold); }
+.c17-hero h1 span em { font-style: normal; color: var(--gold-large); }
 .c17-hero .lede { font-size: 18px; color: var(--ti-700); max-width: 36ch; margin: 0 0 28px; }
 .c17-hero .acts { display: flex; flex-wrap: wrap; gap: 10px; }
 .c17-hero .dialbox { width: min(100%, 640px, 74vh); justify-self: center; }
@@ -118,7 +119,7 @@
 .c17-honours .head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px 48px; margin-bottom: clamp(36px, 5vw, 64px); }
 .c17-reg { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(32px, 6vw, 96px); margin: 0; padding: 0; list-style: none; }
 .c17-reg li { display: grid; grid-template-columns: 2.2ch minmax(0, 1fr); align-items: baseline; column-gap: 24px; padding: 22px 0; border-top: 1px solid var(--ti-100); }
-.c17-reg .n { font: 400 clamp(56px, 6vw, 84px)/.9 var(--display); color: var(--gold); grid-row: span 2; }
+.c17-reg .n { font: 400 clamp(56px, 6vw, 84px)/.9 var(--display); color: var(--gold-large); grid-row: span 2; }
 .c17-reg .t { font: 400 clamp(24px, 2.4vw, 32px)/1.15 var(--display); color: var(--ti-950); }
 .c17-reg .y { color: var(--ti-500); font-size: 15px; }
 .c17-awards { margin-top: clamp(48px, 6vw, 80px); }
@@ -216,7 +217,7 @@
 .c17-form .full { grid-column: 1 / -1; }
 .c17-form label { display: grid; gap: 6px; font-size: 14px; color: var(--ti-700); font-weight: 500; }
 .c17-form input, .c17-form select, .c17-form textarea { font: 400 16px/1.4 var(--text); color: var(--ti-950); background: var(--white); border: 1px solid var(--ti-300); border-radius: 14px; padding: 13px 14px; min-height: 48px; caret-color: var(--gold); transition: border-color .2s, box-shadow .2s; }
-.c17-form input::placeholder, .c17-form textarea::placeholder { color: #757c82; }
+.c17-form input::placeholder, .c17-form textarea::placeholder { color: #687076; }
 .c17-form input:focus, .c17-form select:focus, .c17-form textarea:focus { outline: none; border-color: var(--gold); box-shadow: 0 0 0 3px rgba(195, 154, 69, .25); }
 .c17-form textarea { min-height: 150px; resize: vertical; }
 .c17-form select { appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%233b4045' stroke-width='1.8'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; padding-right: 40px; }
