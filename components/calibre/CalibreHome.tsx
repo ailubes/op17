@@ -4,12 +4,13 @@ import React, { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useForm, ValidationError } from "@formspree/react";
 import { Dial, SEASON_YEARS } from "./Dial";
+import { FlameBand } from "./FlameBand";
 import { getCalibreCopy, type CalibreCopy } from "@/lib/calibre-copy";
 import { getMessages, type HomeMessages } from "@/lib/i18n";
 import { getClientLocale, setClientLocale, type AppLocale } from "@/lib/locale";
 
 // Framed so his face sits in the lower half of the aperture, clear of the hands at 10:10.
-const HERO_PHOTO = { src: "/images/oleh-attack.jpg", x: 545, y: 110, w: 800, h: 533, scale: 1.12 };
+const HERO_PHOTO = { src: "/images/oleh-attack.jpg", x: 540, y: 135, w: 800, h: 533, scale: 1.36 };
 const LOCALES: { id: AppLocale; label: string }[] = [
   { id: "en", label: "EN" },
   { id: "uk", label: "UA" },
@@ -93,7 +94,7 @@ const Hero: React.FC<{ c: CalibreCopy }> = ({ c }) => {
             </div>
           </div>
           <div className="dialbox">
-            <Dial active={SEASON_YEARS.length - 1} minuteDeg={60} ring={ring} label={c.hero.dialLabel} photo={{ ...HERO_PHOTO, alt: c.hero.photoAlt }} />
+            <Dial active={SEASON_YEARS.length - 1} ring={ring} label={c.hero.dialLabel} photo={{ ...HERO_PHOTO, alt: c.hero.photoAlt }} />
           </div>
         </div>
         <div className="c17-caseback" aria-label={c.caseback.label}>
@@ -107,6 +108,7 @@ const Hero: React.FC<{ c: CalibreCopy }> = ({ c }) => {
           </dl>
         </div>
       </div>
+      <FlameBand seed={17} height={200} className="c17-hero-flame" />
     </section>
   );
 };
@@ -223,20 +225,6 @@ const Seasons: React.FC<{ c: CalibreCopy }> = ({ c }) => {
 };
 
 /* ---------------- Perugia chapter: the flame ignites ---------------- */
-const Flame: React.FC = () => (
-  <svg className="c17-flame" viewBox="0 0 120 160" aria-hidden="true">
-    <defs>
-      <linearGradient id="c17fl" x1="0" y1="1" x2="0" y2="0">
-        <stop offset="0" stopColor="#ffb000" />
-        <stop offset=".6" stopColor="#ff3b1f" />
-        <stop offset="1" stopColor="#c81e12" />
-      </linearGradient>
-    </defs>
-    <path d="M60 4 C70 34 98 50 100 92 C102 130 82 156 60 156 C38 156 18 132 20 98 C22 72 38 62 42 40 C52 56 50 70 58 78 C66 60 56 30 60 4 Z" fill="url(#c17fl)" />
-    <path d="M60 70 C66 92 82 100 80 124 C79 142 70 152 60 152 C49 152 40 142 40 126 C40 108 54 100 60 70 Z" fill="#ffd36b" opacity=".9" />
-  </svg>
-);
-
 const Perugia: React.FC<{ c: CalibreCopy }> = ({ c }) => {
   const ref = useRef<HTMLElement>(null);
   const [lit, setLit] = useState(false);
@@ -251,10 +239,7 @@ const Perugia: React.FC<{ c: CalibreCopy }> = ({ c }) => {
     <section className="c17-perugia" id="perugia" ref={ref} data-lit={lit} aria-labelledby="c17-pg">
       <div className="wrap cols">
         <div>
-          <h2 id="c17-pg">
-            <Flame />
-            {c.perugia.title}
-          </h2>
+          <h2 id="c17-pg">{c.perugia.title}</h2>
           {c.perugia.paragraphs.map((p, i) => (
             <p key={i}>{p}</p>
           ))}
@@ -268,6 +253,7 @@ const Perugia: React.FC<{ c: CalibreCopy }> = ({ c }) => {
           <small className="credit">{c.credit}</small>
         </div>
       </div>
+      <FlameBand seed={2019} height={260} base="#0f1112" className="c17-perugia-flame" />
     </section>
   );
 };
@@ -444,6 +430,7 @@ const Partners: React.FC<{ c: CalibreCopy; f: HomeMessages["contact"] }> = ({ c,
 /* ---------------- Footer ---------------- */
 const Footer: React.FC<{ c: CalibreCopy }> = ({ c }) => (
   <footer className="c17-foot">
+    <FlameBand seed={1997} height={200} className="c17-foot-flame" />
     <div className="wrap">
       <span>© {new Date().getFullYear()} · {c.footer.rights}</span>
       <nav aria-label="Footer">

@@ -77,12 +77,14 @@
 
 /* Hero */
 .c17-hero { padding-block: clamp(24px, 4vw, 48px) 0; }
-.c17-hero .stage { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(24px, 4vw, 64px); align-items: center; }
-.c17-hero h1 { font-size: clamp(48px, 6.4vw, 96px); line-height: .98; margin: 0 0 22px; color: var(--ti-950); }
+.c17-hero .stage { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 64px); align-items: center; }
+.c17-hero h1 { font-size: clamp(44px, 5.4vw, 84px); line-height: .98; margin: 0 0 22px; color: var(--ti-950); overflow-wrap: anywhere; }
+.c17-hero h1 .nm { display: block; }
 .c17-hero h1 span { display: block; color: var(--ti-500); }
 .c17-hero h1 span em { font-style: normal; color: var(--gold-large); }
 .c17-hero .lede { font-size: 18px; color: var(--ti-700); max-width: 36ch; margin: 0 0 28px; }
 .c17-hero .acts { display: flex; flex-wrap: wrap; gap: 10px; }
+.c17-hero .acts .btn { padding: 0 18px; }
 .c17-hero .dialbox { width: min(100%, 640px, 74vh); justify-self: center; }
 .c17-caseback { display: flex; flex-wrap: wrap; gap: 8px 36px; align-items: baseline; padding-block: 18px; margin-top: clamp(20px, 3vw, 36px); border-top: 1px solid var(--ti-100); color: var(--ti-500); font-size: 14px; }
 .c17-caseback dl { display: contents; }
@@ -99,6 +101,13 @@
 .c17-dial .hour, .c17-dial .min { transform-origin: 310px 310px; transition: transform .9s var(--click); }
 .c17-dial .yr { transition: fill .4s var(--ease); }
 @keyframes c17-sweep { to { transform: rotate(360deg); } }
+
+/* Perugia flame bands */
+.c17-flameband { display: block; width: 100%; height: auto; }
+.c17-hero-flame { height: clamp(110px, 13vw, 200px); margin-top: clamp(8px, 2vw, 24px); }
+.c17-foot-flame { height: clamp(96px, 11vw, 160px); background: var(--paper); }
+.c17-perugia-flame { position: absolute; left: 0; right: 0; bottom: 0; height: clamp(140px, 18vw, 260px); z-index: -1; transform: translateY(70%); transition: transform 1.6s var(--ease); }
+.c17-perugia[data-lit="true"] .c17-perugia-flame { transform: translateY(0); }
 
 /* Movement */
 .c17-movement { padding-block: clamp(56px, 7vw, 96px) clamp(72px, 10vw, 140px); }
@@ -159,9 +168,9 @@
 
 /* Perugia — the one dark chapter, where the flame lives */
 .c17-perugia { position: relative; background: var(--ti-950); color: #eceeef; overflow: hidden; isolation: isolate; }
-.c17-perugia::before { content: ""; position: absolute; inset: 0; z-index: -1; background: radial-gradient(70% 55% at 22% 105%, rgba(255, 96, 31, .62), rgba(255, 59, 31, .28) 38%, transparent 68%), radial-gradient(40% 30% at 18% 102%, rgba(255, 190, 60, .45), transparent 70%); clip-path: inset(100% 0 0 0); transition: clip-path 1.6s var(--ease); }
+.c17-perugia::before { content: none; position: absolute; inset: 0; z-index: -1; background: radial-gradient(70% 55% at 22% 105%, rgba(255, 96, 31, .62), rgba(255, 59, 31, .28) 38%, transparent 68%), radial-gradient(40% 30% at 18% 102%, rgba(255, 190, 60, .45), transparent 70%); clip-path: inset(100% 0 0 0); transition: clip-path 1.6s var(--ease); }
 .c17-perugia[data-lit="true"]::before { clip-path: inset(0 0 0 0); }
-.c17-perugia .cols { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: clamp(32px, 6vw, 96px); align-items: center; padding-block: clamp(72px, 10vw, 140px); }
+.c17-perugia .cols { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: clamp(32px, 6vw, 96px); align-items: center; padding-block: clamp(72px, 10vw, 140px) clamp(140px, 18vw, 240px); }
 .c17-perugia h2 { font-size: clamp(56px, 8vw, 96px); line-height: .95; margin: 0 0 24px; color: var(--white); }
 .c17-perugia p { color: #c4c8cb; max-width: 52ch; margin: 0 0 16px; }
 .c17-perugia .fig { display: flex; gap: 20px; align-items: center; margin-top: 32px; padding-top: 24px; border-top: 1px solid rgba(255, 255, 255, .14); }
@@ -170,9 +179,6 @@
 .c17-perugia .photo { position: relative; border-radius: 4px; overflow: hidden; aspect-ratio: 4 / 5; outline: 1px solid rgba(255, 255, 255, .16); outline-offset: 8px; }
 .c17-perugia .photo img { width: 100%; height: 100%; object-fit: cover; object-position: 33% 30%; }
 .c17-perugia .credit { position: absolute; left: 12px; bottom: 10px; font-size: 12px; color: rgba(255, 255, 255, .85); text-shadow: 0 1px 3px rgba(0, 0, 0, .6); }
-.c17-flame { display: block; width: clamp(44px, 5vw, 64px); height: auto; margin-bottom: 18px; filter: drop-shadow(0 8px 24px rgba(255, 59, 31, .55)); }
-.c17-flame path { transform-origin: 50% 100%; animation: c17-flick 2.4s ease-in-out infinite alternate; }
-@keyframes c17-flick { 0% { transform: scale(1, 1); } 50% { transform: scale(.96, 1.04); } 100% { transform: scale(1.02, .97); } }
 @media (max-width: 860px) { .c17-perugia .cols { grid-template-columns: 1fr; } .c17-perugia .photo { aspect-ratio: 4 / 3; } }
 
 /* Two homes */
@@ -227,11 +233,12 @@
 @media (max-width: 860px) { .c17-partners .cols, .c17-form { grid-template-columns: 1fr; } }
 
 /* Footer */
-.c17-foot { border-top: 1px solid var(--ti-100); padding-block: 32px 40px; color: var(--ti-500); font-size: 14px; }
+.c17-foot { padding-block: 0 40px; color: #b4b9bd; font-size: 14px; background: var(--ti-950); }
+.c17-foot .wrap { padding-top: 12px; }
 .c17-foot .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; align-items: center; }
 .c17-foot nav { display: flex; gap: 20px; flex-wrap: wrap; }
 .c17-foot a { text-decoration: none; }
-.c17-foot a:hover { color: var(--ti-950); }
+.c17-foot a:hover { color: #fff; }
 
 @media (prefers-reduced-motion: reduce) {
   .c17 *, .c17 *::before, .c17 *::after { animation: none !important; transition: none !important; }

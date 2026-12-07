@@ -166,7 +166,9 @@ A cool titanium monochrome on warm-white paper, with gold as the only chromatic 
 
 **The Gold Ink Rule.** Bright `gold` measures 2.5:1 on dial paper; it is an ornament tone. Any gold that carries words or numbers a reader needs is set in `gold-ink` on light grounds and `gold-hi` on the dark chapter. Display-size gold (the wordmark and hero "17", honours register numerals) uses `gold-large` #9a7629, 4.1:1 on paper.
 
-**The One Flame Rule.** The flame appears as the dial's second hand and in the single dark Perugia chapter. Nowhere else.
+**The Flame Band Rule.** The Perugia flame pattern (`components/calibre/FlameBand.tsx`) is jagged flame tongues traced as six stacked colour contours (#ffd200, #ff3b1f, #18b85a, #1e6bff, #ff3fa4, #22c7e8) inside a titanium-950 body, after the pattern on Perugia's shorts. It is the one place the page uses colour beyond gold and titanium. Use it only as a full-bleed band at a threshold: the hero's foot, the base of the Block Devils chapter (rising in when the chapter comes into view), and the top of the footer. Never behind text, never as a card fill, and never more than once per screen.
+
+**The One Flame Rule.** The flame appears as the dial's second hand and as the Flame Band (below). Nowhere else: no flame icons, glows or flame-coloured text.
 
 ## Typography
 

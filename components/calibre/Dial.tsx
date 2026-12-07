@@ -132,7 +132,7 @@ export const Dial: React.FC<DialProps> = ({
       {/* hands: drawn over the aperture, like a real dial over its window */}
       <g strokeLinecap="round">
         <line className="hour" x1={C} y1={C + 18} x2={C} y2={C - (photo ? 176 : minuteDeg === undefined ? 172 : 150)} stroke="#24272a" strokeWidth={photo ? 9 : 11} style={{ transform: `rotate(${hDeg}deg)` }} />
-        {(photo || minuteDeg !== undefined) && (
+        {minuteDeg !== undefined && (
           <line className="min" x1={C} y1={C + 24} x2={C} y2={C - (photo ? 240 : 222)} stroke={photo ? "#3b4045" : "#656c72"} strokeWidth={photo ? 5 : 6} style={{ transform: `rotate(${mDeg}deg)` }} />
         )}
       </g>
