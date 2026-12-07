@@ -1,0 +1,469 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-06T18:25:11+00:00",
+  "title": "Design System: OP17 · Calibre 17",
+  "extensions": {
+    "colorMeta": {
+      "gold": {
+        "role": "primary",
+        "displayName": "Honours Gold",
+        "canonical": "#c39a45",
+        "tonalRamp": [
+          "#1c0f00",
+          "#372500",
+          "#553e09",
+          "#7b5e1f",
+          "#a48035",
+          "#cca454",
+          "#efcc88",
+          "#ffeaae"
+        ]
+      },
+      "gold-ink": {
+        "role": "primary",
+        "displayName": "Gold Ink",
+        "canonical": "#7f611f",
+        "tonalRamp": [
+          "#1c0f00",
+          "#372500",
+          "#553e09",
+          "#7b5e1f",
+          "#a48035",
+          "#cca454",
+          "#efcc88",
+          "#ffeaae"
+        ]
+      },
+      "gold-hi": {
+        "role": "primary",
+        "displayName": "Polished Gold",
+        "canonical": "#e3c27a",
+        "tonalRamp": [
+          "#1c0f00",
+          "#372500",
+          "#553e09",
+          "#7b5e1f",
+          "#a48035",
+          "#cca454",
+          "#efcc88",
+          "#ffeaae"
+        ]
+      },
+      "flame": {
+        "role": "secondary",
+        "displayName": "Block Devils Flame",
+        "canonical": "#ff3b1f",
+        "tonalRamp": [
+          "#350000",
+          "#5b0000",
+          "#840000",
+          "#b81700",
+          "#ef3418",
+          "#ff6a4f",
+          "#ff9f85",
+          "#ffc5ac"
+        ]
+      },
+      "flame-amber": {
+        "role": "secondary",
+        "displayName": "Flame Amber",
+        "canonical": "#ffb000",
+        "tonalRamp": [
+          "#1e0d00",
+          "#3c2300",
+          "#5d3a00",
+          "#875900",
+          "#b37900",
+          "#e29b00",
+          "#ffc13e",
+          "#ffe176"
+        ]
+      },
+      "dial-paper": {
+        "role": "neutral",
+        "displayName": "Dial Paper",
+        "canonical": "#fbfbf9",
+        "tonalRamp": [
+          "#17191b",
+          "#24272a",
+          "#3b4045",
+          "#656c72",
+          "#b4b9bd",
+          "#e3e5e7",
+          "#fbfbf9",
+          "#ffffff"
+        ]
+      },
+      "case-white": {
+        "role": "neutral",
+        "displayName": "Case White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#17191b",
+          "#24272a",
+          "#3b4045",
+          "#656c72",
+          "#b4b9bd",
+          "#e3e5e7",
+          "#fbfbf9",
+          "#ffffff"
+        ]
+      },
+      "titanium-950": {
+        "role": "neutral",
+        "displayName": "Titanium 950",
+        "canonical": "#17191b",
+        "tonalRamp": [
+          "#17191b",
+          "#24272a",
+          "#3b4045",
+          "#656c72",
+          "#b4b9bd",
+          "#e3e5e7",
+          "#fbfbf9",
+          "#ffffff"
+        ]
+      },
+      "titanium-900": {
+        "role": "neutral",
+        "displayName": "Titanium 900",
+        "canonical": "#24272a",
+        "tonalRamp": [
+          "#17191b",
+          "#24272a",
+          "#3b4045",
+          "#656c72",
+          "#b4b9bd",
+          "#e3e5e7",
+          "#fbfbf9",
+          "#ffffff"
+        ]
+      },
+      "titanium-700": {
+        "role": "neutral",
+        "displayName": "Titanium 700",
+        "canonical": "#3b4045",
+        "tonalRamp": [
+          "#17191b",
+          "#24272a",
+          "#3b4045",
+          "#656c72",
+          "#b4b9bd",
+          "#e3e5e7",
+          "#fbfbf9",
+          "#ffffff"
+        ]
+      },
+      "titanium-500": {
+        "role": "neutral",
+        "displayName": "Titanium 500",
+        "canonical": "#656c72",
+        "tonalRamp": [
+          "#17191b",
+          "#24272a",
+          "#3b4045",
+          "#656c72",
+          "#b4b9bd",
+          "#e3e5e7",
+          "#fbfbf9",
+          "#ffffff"
+        ]
+      },
+      "titanium-300": {
+        "role": "neutral",
+        "displayName": "Titanium 300",
+        "canonical": "#b4b9bd",
+        "tonalRamp": [
+          "#17191b",
+          "#24272a",
+          "#3b4045",
+          "#656c72",
+          "#b4b9bd",
+          "#e3e5e7",
+          "#fbfbf9",
+          "#ffffff"
+        ]
+      },
+      "titanium-100": {
+        "role": "neutral",
+        "displayName": "Titanium 100",
+        "canonical": "#e3e5e7",
+        "tonalRamp": [
+          "#17191b",
+          "#24272a",
+          "#3b4045",
+          "#656c72",
+          "#b4b9bd",
+          "#e3e5e7",
+          "#fbfbf9",
+          "#ffffff"
+        ]
+      },
+      "paper-on-dark": {
+        "role": "neutral",
+        "displayName": "Paper on Dark",
+        "canonical": "#eceeef",
+        "tonalRamp": [
+          "#17191b",
+          "#24272a",
+          "#3b4045",
+          "#656c72",
+          "#b4b9bd",
+          "#e3e5e7",
+          "#fbfbf9",
+          "#ffffff"
+        ]
+      },
+      "ink-on-dark": {
+        "role": "neutral",
+        "displayName": "Ink on Dark",
+        "canonical": "#c4c8cb",
+        "tonalRamp": [
+          "#17191b",
+          "#24272a",
+          "#3b4045",
+          "#656c72",
+          "#b4b9bd",
+          "#e3e5e7",
+          "#fbfbf9",
+          "#ffffff"
+        ]
+      },
+      "error": {
+        "role": "error",
+        "displayName": "Error Red",
+        "canonical": "#a3261a",
+        "tonalRamp": [
+          "#340000",
+          "#580000",
+          "#7e0d05",
+          "#ab3326",
+          "#cb6253",
+          "#ea8e7f",
+          "#ffbaad",
+          "#ffdcd0"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero name only; second line in titanium-500 with the 17 in gold."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Season entries, register and zone titles."
+      },
+      "numeral": {
+        "displayName": "Numeral",
+        "purpose": "Honours counts, years, case-back and spec values; always tabular lining figures."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text, 46-62ch."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "Hero lede and section intros."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Buttons, nav, pills, field labels, captions; sentence case."
+      }
+    },
+    "shadows": [
+      {
+        "name": "field-focus-halo",
+        "value": "0 0 0 3px rgba(195, 154, 69, .25)",
+        "purpose": "Form fields on focus, with a gold border."
+      },
+      {
+        "name": "flame-glow",
+        "value": "drop-shadow(0 8px 24px rgba(255, 59, 31, .55))",
+        "purpose": "Filter on the Perugia flame mark only."
+      },
+      {
+        "name": "credit-legibility",
+        "value": "text-shadow: 0 1px 3px rgba(0, 0, 0, .6)",
+        "purpose": "Photo credits over imagery."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Default for colour, underline and reveal transitions (0.2-0.4s; 1.6s for the dark-chapter ignition)."
+      },
+      {
+        "name": "click",
+        "value": "cubic-bezier(0.3, 1.3, 0.6, 1)",
+        "purpose": "Dial hands stepping into place, 0.9s; a deliberate mechanical overshoot."
+      },
+      {
+        "name": "sweep",
+        "value": "rotate 360deg, 30s linear infinite",
+        "purpose": "Flame second hand."
+      },
+      {
+        "name": "flicker",
+        "value": "scale keyframes, 2.4s ease-in-out infinite alternate",
+        "purpose": "Perugia flame mark."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation and transition: none",
+        "purpose": "All motion stops under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "single-column-register",
+        "value": "760px"
+      },
+      {
+        "name": "stack",
+        "value": "860px"
+      },
+      {
+        "name": "nav-drawer",
+        "value": "1000px"
+      },
+      {
+        "name": "strip-align",
+        "value": "1360px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Ink Button",
+      "kind": "button",
+      "refersTo": "button-ink",
+      "description": "Primary action; one per group.",
+      "html": "<button class=\"ds-btn-ink\">His story</button>",
+      "css": ".ds-btn-ink{font-family:Onest,system-ui,sans-serif;display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-size:16px;font-weight:500;line-height:1;cursor:pointer;transition:background-color .25s cubic-bezier(0.16,1,0.3,1),color .25s cubic-bezier(0.16,1,0.3,1),border-color .25s cubic-bezier(0.16,1,0.3,1),transform .25s cubic-bezier(0.16,1,0.3,1);background:#17191b;color:#fff;border:1px solid #17191b;} .ds-btn-ink:hover{background:#3b4045;border-color:#3b4045;} .ds-btn-ink:focus-visible{outline:2px solid #c39a45;outline-offset:3px;} .ds-btn-ink:active{transform:translateY(1px);}"
+    },
+    {
+      "name": "Line Button",
+      "kind": "button",
+      "refersTo": "button-line",
+      "description": "Secondary action and the mobile Menu pill.",
+      "html": "<button class=\"ds-btn-line\">Shop #17</button>",
+      "css": ".ds-btn-line{font-family:Onest,system-ui,sans-serif;display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-size:16px;font-weight:500;line-height:1;cursor:pointer;transition:background-color .25s cubic-bezier(0.16,1,0.3,1),color .25s cubic-bezier(0.16,1,0.3,1),border-color .25s cubic-bezier(0.16,1,0.3,1),transform .25s cubic-bezier(0.16,1,0.3,1);background:transparent;color:#24272a;border:1px solid #b4b9bd;} .ds-btn-line:hover{border-color:#24272a;} .ds-btn-line:focus-visible{outline:2px solid #c39a45;outline-offset:3px;} .ds-btn-line:active{transform:translateY(1px);}"
+    },
+    {
+      "name": "Gold Button",
+      "kind": "button",
+      "refersTo": "button-gold",
+      "description": "Honours or partnership action; gold-ink label, fills gold on hover.",
+      "html": "<button class=\"ds-btn-gold\">Partnerships</button>",
+      "css": ".ds-btn-gold{font-family:Onest,system-ui,sans-serif;display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-size:16px;font-weight:500;line-height:1;cursor:pointer;transition:background-color .25s cubic-bezier(0.16,1,0.3,1),color .25s cubic-bezier(0.16,1,0.3,1),border-color .25s cubic-bezier(0.16,1,0.3,1),transform .25s cubic-bezier(0.16,1,0.3,1);background:transparent;color:#7f611f;border:1px solid #c39a45;} .ds-btn-gold:hover{background:#c39a45;color:#17191b;} .ds-btn-gold:focus-visible{outline:2px solid #c39a45;outline-offset:3px;} .ds-btn-gold:active{transform:translateY(1px);}"
+    },
+    {
+      "name": "Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Form field with label above; gold border, halo and caret on focus.",
+      "html": "<label class=\"ds-field\">Name<input placeholder=\"Your name\"></label>",
+      "css": ".ds-field{font-family:Onest,system-ui,sans-serif;display:grid;gap:6px;font-size:14px;font-weight:500;color:#3b4045;max-width:320px;} .ds-field input{font-family:Onest,system-ui,sans-serif;font-size:16px;color:#17191b;background:#fff;border:1px solid #b4b9bd;border-radius:14px;padding:13px 14px;min-height:48px;caret-color:#c39a45;transition:border-color .2s,box-shadow .2s;} .ds-field input::placeholder{color:#757c82;} .ds-field input:focus{outline:none;border-color:#c39a45;box-shadow:0 0 0 3px rgba(195,154,69,.25);}"
+    },
+    {
+      "name": "Header",
+      "kind": "nav",
+      "refersTo": "language-toggle-active",
+      "description": "Wordmark, links with a drawn gold underline on hover, and the EN/UA/IT pill switch.",
+      "html": "<header class=\"ds-head\"><a class=\"ds-mark\" href=\"#\">OP<b>17</b></a><nav class=\"ds-nav\"><a href=\"#\">Story</a><a href=\"#\">Honours</a><a href=\"#\">Seasons</a></nav><div class=\"ds-lang\"><button aria-pressed=\"true\">EN</button><button aria-pressed=\"false\">UA</button><button aria-pressed=\"false\">IT</button></div></header>",
+      "css": ".ds-head{display:flex;align-items:center;justify-content:space-between;gap:24px;height:68px;padding:0 20px;background:rgba(251,251,249,.94);border-bottom:1px solid #e3e5e7;} .ds-mark{font-family:Forum,'Times New Roman',serif;font-weight:400;font-size:26px;line-height:1;color:#17191b;text-decoration:none;} .ds-mark b{font-weight:400;color:#c39a45;} .ds-nav{display:flex;gap:24px;font-family:Onest,system-ui,sans-serif;font-size:15px;} .ds-nav a{color:#3b4045;text-decoration:none;padding:8px 0;background:linear-gradient(#c39a45,#c39a45) no-repeat 0 100%/0 1px;transition:background-size .3s cubic-bezier(0.16,1,0.3,1),color .2s;} .ds-nav a:hover{color:#17191b;background-size:100% 1px;} .ds-nav a:focus-visible{outline:2px solid #c39a45;outline-offset:3px;border-radius:4px;} .ds-lang{display:flex;border:1px solid #e3e5e7;border-radius:999px;padding:3px;} .ds-lang button{font-family:Onest,system-ui,sans-serif;font-size:13px;font-weight:500;min-width:38px;min-height:32px;border-radius:999px;border:0;background:none;color:#656c72;cursor:pointer;} .ds-lang button[aria-pressed=true]{background:#17191b;color:#fff;} .ds-lang button:focus-visible{outline:2px solid #c39a45;outline-offset:3px;}"
+    },
+    {
+      "name": "Catalogue Plate (spec sheet)",
+      "kind": "card",
+      "refersTo": "catalogue-plate",
+      "description": "The world's container: 2px titanium over, 1px light under; rows on hairlines with dotted leaders.",
+      "html": "<aside class=\"ds-plate\"><h3>Specification</h3><dl><div><dt>Height</dt><span class=\"ds-lead\"></span><dd>195 cm</dd></div><div><dt>Spike</dt><span class=\"ds-lead\"></span><dd>345 cm</dd></div><div><dt>Number</dt><span class=\"ds-lead\"></span><dd>17</dd></div></dl></aside>",
+      "css": ".ds-plate{max-width:380px;border-top:2px solid #24272a;border-bottom:1px solid #b4b9bd;padding:20px 0 8px;font-family:Onest,system-ui,sans-serif;} .ds-plate h3{font-family:Forum,'Times New Roman',serif;font-weight:400;font-size:26px;margin:0 0 14px;color:#17191b;letter-spacing:-0.01em;} .ds-plate dl{margin:0;} .ds-plate div{display:flex;align-items:baseline;gap:10px;padding:10px 0;border-top:1px solid #e3e5e7;font-size:15px;} .ds-plate dt{color:#656c72;white-space:nowrap;} .ds-lead{flex:1;border-bottom:1px dotted #b4b9bd;transform:translateY(-4px);min-width:12px;} .ds-plate dd{margin:0;color:#17191b;font-weight:500;font-variant-numeric:tabular-nums lining-nums;}"
+    },
+    {
+      "name": "Honours Register Row",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Oversized engraved count beside the trophy name and years, on a hairline.",
+      "html": "<ul class=\"ds-reg\"><li><span class=\"n\">3</span><span class=\"t\">Club World Championship</span><span class=\"y\">2022 · 2023 · 2025</span></li></ul>",
+      "css": ".ds-reg{list-style:none;margin:0;padding:0;max-width:520px;} .ds-reg li{display:grid;grid-template-columns:2.2ch minmax(0,1fr);align-items:baseline;column-gap:24px;padding:22px 0;border-top:1px solid #e3e5e7;} .ds-reg .n{font-family:Forum,'Times New Roman',serif;font-weight:400;font-size:72px;line-height:.9;color:#7f611f;grid-row:span 2;font-variant-numeric:tabular-nums lining-nums;} .ds-reg .t{font-family:Forum,'Times New Roman',serif;font-weight:400;font-size:28px;line-height:1.15;color:#17191b;} .ds-reg .y{font-family:Onest,system-ui,sans-serif;font-size:15px;color:#656c72;}"
+    },
+    {
+      "name": "Calibre Dial",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Signature titanium-bezel dial with gold indices, season numerals, a date window and the flame second hand.",
+      "html": "<svg class=\"ds-dial\" viewBox=\"0 0 620 620\" role=\"img\" aria-label=\"2025\"><defs><linearGradient id=\"dsti\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#f1f2f3\"/><stop offset=\".42\" stop-color=\"#a7acb0\"/><stop offset=\".52\" stop-color=\"#dfe2e4\"/><stop offset=\".7\" stop-color=\"#8d9398\"/><stop offset=\"1\" stop-color=\"#c9cdd0\"/></linearGradient><linearGradient id=\"dsfl\" x1=\"0\" y1=\"1\" x2=\"0\" y2=\"0\"><stop offset=\"0\" stop-color=\"#ffb000\"/><stop offset=\".55\" stop-color=\"#ff3b1f\"/><stop offset=\"1\" stop-color=\"#ff3b1f\" stop-opacity=\".2\"/></linearGradient></defs><circle cx=\"310\" cy=\"310\" r=\"303\" fill=\"none\" stroke=\"url(#dsti)\" stroke-width=\"16\"/><circle cx=\"310\" cy=\"310\" r=\"294\" fill=\"#fff\" stroke=\"#c6cacd\"/><g stroke=\"#c39a45\" stroke-width=\"4\" stroke-linecap=\"round\"><line x1=\"310\" y1=\"42\" x2=\"310\" y2=\"21\"/><line x1=\"578\" y1=\"310\" x2=\"599\" y2=\"310\"/><line x1=\"310\" y1=\"578\" x2=\"310\" y2=\"599\"/><line x1=\"42\" y1=\"310\" x2=\"21\" y2=\"310\"/></g><g font-family=\"Forum,serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"#8a9095\"><text x=\"310\" y=\"121\">2015</text><text x=\"506\" y=\"317\">2018</text><text x=\"310\" y=\"513\">2021</text><text x=\"114\" y=\"317\" fill=\"#7f611f\">2024</text></g><g stroke-linecap=\"round\"><line class=\"h\" x1=\"310\" y1=\"328\" x2=\"310\" y2=\"138\" stroke=\"#24272a\" stroke-width=\"11\"/><line class=\"m\" x1=\"310\" y1=\"334\" x2=\"310\" y2=\"88\" stroke=\"#656c72\" stroke-width=\"6\"/></g><g class=\"s\"><path d=\"M307,344 L310,60 L313,344 Z\" fill=\"url(#dsfl)\"/><path d=\"M310,48 C297,78 295,98 310,118 C325,98 322,74 310,48 Z\" fill=\"#ff3b1f\"/></g><rect x=\"244\" y=\"368\" width=\"132\" height=\"52\" rx=\"26\" fill=\"#fff\" stroke=\"#d5d8da\"/><text x=\"310\" y=\"407\" text-anchor=\"middle\" font-family=\"Forum,serif\" font-size=\"38\" fill=\"#7f611f\">2024</text><circle cx=\"310\" cy=\"310\" r=\"12\" fill=\"#c39a45\" stroke=\"#fff\" stroke-width=\"3\"/></svg>",
+      "css": ".ds-dial{display:block;width:260px;height:auto;} .ds-dial .h{transform-origin:310px 310px;transform:rotate(270deg);transition:transform .9s cubic-bezier(0.3,1.3,0.6,1);} .ds-dial .m{transform-origin:310px 310px;transform:rotate(36deg);transition:transform .9s cubic-bezier(0.3,1.3,0.6,1);} .ds-dial:hover .h{transform:rotate(300deg);} .ds-dial .s{transform-origin:310px 310px;animation:ds-sweep 30s linear infinite;} @keyframes ds-sweep{to{transform:rotate(360deg);}} @media (prefers-reduced-motion:reduce){.ds-dial *{animation:none!important;transition:none!important;}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Calibre 17 Catalogue",
+    "overview": "The site reads like a haute-horlogerie catalogue for a single movement. The player is the calibre; his seasons are hour numerals, his trophies are engraved around a chapter ring, and his body is listed like a spec sheet. Greatness is shown as precision: dial-paper white, brushed titanium for structure and type, gold reserved for what was won, and one flame-coloured second hand that never stops sweeping.\n\nDensity is calm and editorial. Sections breathe on a tall vertical rhythm, content sits in hairline-ruled rows instead of boxes, and the one dark chapter (Perugia) is where the flame ignites. Motion is mechanical: hands step into place with a slight overshoot, the second hand sweeps linearly, and nothing bounces for decoration.\n\nThis world replaces the old dark \"Ukrainian Thunder\" look (giant condensed name, dark hero, stats strip), which is the confirmed anti-reference. The legacy `components/*.tsx` that still serve other pages are not part of this system.",
+    "keyCharacteristics": [
+      "Light dial-paper ground with a titanium grey ramp for all structure and text.",
+      "Gold is the honours metal: indices, trophy numerals, the \"17\", and the interaction accent.",
+      "Engraved serif display (Forum) over a clean grotesk (Onest); both carry Cyrillic.",
+      "Hairline catalogue plates (2px titanium top rule, 1px light bottom rule) instead of cards.",
+      "The titanium-bezel Dial is the signature component and recurs at three scales.",
+      "One dark chapter per page, and the flame lives only there and on the second hand."
+    ],
+    "rules": [
+      {
+        "name": "The Honours Metal Rule",
+        "body": "Gold marks what was won, what is selected, and where the hand points. It never fills a surface or a section.",
+        "section": "colors"
+      },
+      {
+        "name": "The Gold Ink Rule",
+        "body": "Bright `gold` measures 2.5:1 on dial paper; it is an ornament tone. Any gold that carries words or numbers a reader needs is set in `gold-ink` on light grounds and `gold-hi` on the dark chapter.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Flame Rule",
+        "body": "The flame appears as the dial's second hand and in the single dark Perugia chapter. Nowhere else.",
+        "section": "colors"
+      },
+      {
+        "name": "The Engraved Numeral Rule",
+        "body": "Numbers are the proof, so they get the display face: counts, years, heights, scores and clock readouts are set in Forum with tabular lining figures, never in the text face's bold.",
+        "section": "typography"
+      },
+      {
+        "name": "The Single Weight Rule",
+        "body": "Forum is used at 400 only. Hierarchy comes from size and titanium tone, never from faux bold.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Plate Rule",
+        "body": "Surfaces are flat at rest and stay flat on hover. Separation is a hairline or a ground change, never a lift.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** build containers as catalogue plates: 2px `titanium-900` over, 1px `titanium-300` under, no fill.",
+      "**Do** set every number in Forum with tabular lining figures.",
+      "**Do** keep gold to honours, indices, the \"17\", and interaction cues; set readable gold in `gold-ink` (light) or `gold-hi` (dark).",
+      "**Do** reuse the Dial at its three scales instead of inventing new clock or chart graphics.",
+      "**Do** move hands and selection states on the mechanical overshoot curve, and sweep continuous motion linearly.",
+      "**Do** alternate dial paper and case white bands with 1px `titanium-100` edges.",
+      "**Do** credit photography on the image."
+    ],
+    "donts": [
+      "**Don't** return to the old dark \"Ukrainian Thunder\" hero: dark ground, giant condensed name, stats strip.",
+      "**Don't** put content in rounded, shadowed cards; the Flat Plate Rule holds.",
+      "**Don't** use the flame colours outside the second hand and the single dark chapter, and don't add a second dark band.",
+      "**Don't** set words or numerals a reader needs in bright `gold`, at any size; it measures 2.5:1 on paper, below even the large-text floor.",
+      "**Don't** add small uppercase eyebrow labels above section titles; titles stand alone with an optional lede.",
+      "**Don't** set Forum in bold or use a condensed display face.",
+      "**Don't** invent sponsors, quotes or figures to fill a plate."
+    ]
+  }
+}
